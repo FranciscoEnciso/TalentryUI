@@ -1,9 +1,13 @@
-export default function Header() {
+type HeaderProps = {
+  title: string;
+};
+
+export default function Header({ title }: HeaderProps) {
   return (
     <header className="flex items-center justify-between border-b bg-white px-8 py-4">
       <div>
         <h2 className="text-2xl font-semibold text-slate-800">
-          Dashboard
+          {title}
         </h2>
       </div>
 
@@ -13,7 +17,7 @@ export default function Header() {
         </button>
 
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 text-white font-bold">
+          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 font-bold text-white">
             A
           </div>
 
